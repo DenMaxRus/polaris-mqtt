@@ -873,6 +873,9 @@
       },
       "temperature_oa_sensor": {
         "name": "Температура наружного воздуха"
+      },
+      "weight_sensor": {
+        "name": "Вес"
       }
     },
     "select": {
